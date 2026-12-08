@@ -1,0 +1,7 @@
+PyQt5
+opencv-python
+numpy
+pandas
+openpyxl
+xlsxwriter
+pynput   # desktop-prototype only

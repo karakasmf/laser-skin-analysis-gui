@@ -1,0 +1,26 @@
+<RCC>
+  <qresource prefix="Icons">
+    <file>flash.svg</file>
+    <file>camera.svg</file>
+    <file>play-button.svg</file>
+    <file>frame.svg</file>
+    <file>add.svg</file>
+    <file>add-profile.png</file>
+    <file>delete-user.svg</file>
+    <file>edit.svg</file>
+    <file>background.jpg</file>
+    <file>settings.svg</file>
+    <file>cancel.svg</file>
+    <file>keyboard.svg</file>
+    <file>blank.jpg</file>
+    <file>blemishes.svg</file>
+    <file>empty.png</file>
+    <file>foldericon.ico</file>
+    <file>hairIcon.ico</file>
+    <file>jpg.ico</file>
+    <file>mole.svg</file>
+    <file>new_register.ico</file>
+    <file>search.ico</file>
+    <file>search.svg</file>
+  </qresource>
+</RCC>

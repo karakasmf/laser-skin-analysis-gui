@@ -1,0 +1,20 @@
+# Patient records and photos are never committed
+Hastalar/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.ico
+*.xlsx
+
+# Compiled Qt resources would embed the third-party icons
+# (the placeholder iconResource_rc.py files are tracked)
+resource_rc.py
+
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.iso
+*.rar
+*.zip
